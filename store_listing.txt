@@ -1,0 +1,31 @@
+# ZİHİNDEN TOPLAMA: MAĞAZA LİSTELEME BİLGİLERİ
+
+## 1. Uygulama Adı
+Zihinden Toplama: Onluk Tamamlama
+
+## 2. Kısa Açıklama (Max 80 Karakter)
+1. Sınıf öğrencileri için onluk tamamlama yöntemiyle hızlı ve eğlenceli matematik!
+
+---
+
+## 3. Uzun Açıklama
+Çocuğunuz Matematiği Sevsin, Zihinden İşlem Yapsın!
+
+"Zihinden Toplama: Onluk Tamamlama", 1. sınıf matematik müfredatının en kritik adımlarından biri olan "Onluğa Tamamlama" (Decomposing to Make Ten) metodunu çocuklara en sade ve en eğlenceli şekilde öğreten pedagojik bir araçtır.
+
+### Neden Onluk Tamamlama?
+Matematik yolculuğunun başında sayıları parçalamayı ve 10'a ulaşıp üzerine eklemeyi öğrenen çocuklar, ilerideki karmaşık işlemleri kağıt kalem kullanmadan, saniyeler içinde yapabilecek bir temel kazanırlar. Uygulamamız, bu soyut süreci somutlaştırarak çocuğunuzun matematik özgüvenini artırır.
+
+### Öne Çıkan Özellikler:
+* İki Farklı Seviye: Temel toplamalardan (Seviye 1: 1-9 arası), iki basamaklı sayılarla onluk-birlik ayrımına (Seviye 2: 11-19 arası) kadar adım adım ilerleme.
+* Akıllı Görsel Rehberlik: İşlemi biten kutucuklar sessizce grileşirken, aktif adımlar parlayarak çocuğun odağını her zaman doğru yerde tutar.
+* Soft UI Tasarımı: Gözü yormayan pastel renkler ve yuvarlak hatlar ile profesyonel eğitim araçları standartlarında bir deneyim.
+* Reklamsız ve Çevrimdışı: İnternet gerektirmez, veri toplamaz. Çocuğunuzun güvenle öğrenebileceği tertemiz bir alan.
+* Evrensel Uyumluluk: Telefondan tablete, hatta akıllı tahtalara kadar tüm ekranlarda kusursuz görüntüleme.
+
+RoboYaKids kalitesiyle hazırlanan bu uygulama, küçük matematikçilerin en büyük yardımcısı olacak!
+
+---
+
+## 4. Anahtar Kelimeler
+matematik, zihinden toplama, 1. sınıf, ilkokul matematik, onluk tamamlama, sayı parçalama, eğitici oyun, çocuk matematik, onluk birlik.

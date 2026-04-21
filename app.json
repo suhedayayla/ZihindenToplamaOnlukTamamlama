@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "name": "Zihinden Toplama: Onluk Tamamlama",
+    "slug": "zihindentoplama",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "backgroundColor": "#FFFFFF",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFFFFF"
+    },
+    "ios": {
+      "bundleIdentifier": "com.roboyakids.zihindentoplama",
+      "supportsTablet": true,
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSPrivacyUsageDescription": "Bu uygulama hiçbir kişisel veri toplamaz.",
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.roboyakids.zihindentoplama",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FFFFFF"
+      },
+      "permissions": [],
+      "softwareKeyboardLayoutMode": "pan",
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "name": "Zihinden Toplama",
+      "shortName": "ZT",
+      "description": "1. sınıf öğrencileri için onluk tamamlama matematik oyunu.",
+      "lang": "tr",
+      "backgroundColor": "#FFFFFF",
+      "themeColor": "#0984E3"
+    },
+    "privacy": "unlisted",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "extra": {
+      "allowDataCollection": false,
+      "targetAgeGroup": "children"
+    }
+  }
+}
