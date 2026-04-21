@@ -2,7 +2,7 @@
 
 **Yürürlük Tarihi:** 21 Nisan 2026  
 **Geliştirici:** RoboYaKids  
-**İletişim:** roboyakids@example.com
+**İletişim:** bilgi@roboyakids.com.tr
 
 ---
 
@@ -51,7 +51,7 @@ Güncel politikayı kontrol etmeniz tavsiye edilir.
 ## 6. İletişim
 
 Gizlilikle ilgili sorularınız için:  
-📧 roboyakids@example.com
+📧 bilgi@roboyakids.com.tr
 
 ---
 
